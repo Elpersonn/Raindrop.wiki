@@ -24,3 +24,7 @@ Set the value of password on line 22 to whatever your gmail password is.
 **WARNING: To make the email system work you must first enable unsafe apps in your google account!**
 ### **apps/shorten.lua**
 Replace any reference to `https://elperson.pro/s/` with your domain **REMEMBER TO ADD THE /s/**
+
+***
+After all configuration was completed you may now start building the containers
+To do that simply open a terminal in the directory where you cloned Raindrop to and run `docker-compose up -d`
